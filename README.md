@@ -1,2 +1,2 @@
 # -Phenix-
-Phenix project
+Phenixpack project
